@@ -11,7 +11,7 @@
 - 📫 My mails: vlad1998ss@mail.ru /
 vlad224vlgu@gmail.com
 
-- 📞 Contact: 89046565942 (VladislavSoren)
+- 📞 Contact: 89046565942 (TG: VladislavSoren)
 
 - 🏆 Team (ADEPTeam): https://vk.com/adepteam
 
