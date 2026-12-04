@@ -1,5 +1,5 @@
 
-## <div align="center"> Hello, my name is Vladislav. I'm a Python developer 👨‍💻</div>  
+## <div align="center"> Hello, my name is Vladislav. I'm a developer 👨‍💻</div>  
   
 
 - ⚒️ developing web services and bots
